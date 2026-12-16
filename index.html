@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Max Karltun | Data Engineering & BI Portfolio</title>
+    <meta
+      name="description"
+      content="Technical portfolio of Max Karltun — Data Engineering, SQL, Python, ETL pipelines, data warehousing, and business intelligence projects."
+    />
+    <meta name="author" content="Max Karltun" />
+    <meta name="theme-color" content="#0b0f17" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Max Karltun | Data Engineering & BI Portfolio" />
+    <meta
+      property="og:description"
+      content="Curated showcase of data engineering, SQL, Python, ETL, and analytics projects."
+    />
+    <meta property="og:url" content="https://maxkarltun.github.io/Max-Karltun-Portfolio-Hub/" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" type="image/svg+xml" href="/Max-Karltun-Portfolio-Hub/favicon.svg" />
+    <link rel="preconnect" href="https://api.github.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+
+    <!-- Apply saved theme before React loads to avoid a flash of the wrong theme -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved || (prefersLight ? 'light' : 'dark');
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
