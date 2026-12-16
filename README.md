@@ -1,3 +1,5 @@
+![Max Karltun Portfolio - Featured Work](public/portfolio-preview.png)
+
 # Max Karltun — Technical Project Portfolio
 
 A fast, static portfolio that presents my strongest GitHub projects — data engineering, SQL/Snowflake, Python ETL, business intelligence, and full-stack work — as one curated, recruiter-friendly site.
